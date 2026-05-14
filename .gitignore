@@ -1,0 +1,24 @@
+# Build output
+build/bin/
+frontend/dist/
+frontend/node_modules/
+
+# Go
+*.exe
+*.test
+*.out
+
+# Wails dev artifacts
+frontend/wailsjs/
+
+# Scratchpad data
+~/.config/nl-mongo-agent-desktop/
+
+# Env / secrets
+.env
+*.env.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
